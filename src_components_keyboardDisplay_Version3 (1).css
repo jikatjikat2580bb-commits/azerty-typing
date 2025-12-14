@@ -1,0 +1,12 @@
+.kd-wrap{width:100%}
+.kd-keys{display:flex;flex-direction:column;gap:8px}
+.kd-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.kd-key{position:relative;min-width:46px;padding:10px 8px;border-radius:8px;background:#fff;border:1px solid #e6edf6;text-align:center;font-weight:700}
+.kd-key-label{font-size:16px}
+.kd-hand{position:absolute;right:6px;bottom:6px;font-size:18px;opacity:0;transform:translateY(6px);transition:all .18s ease}
+.kd-key.kd-highlight{outline:3px dashed rgba(43,108,176,0.18);outline-offset:6px;box-shadow:0 12px 24px rgba(43,108,176,0.08)}
+.kd-key.kd-highlight .kd-hand{opacity:1;transform:translateY(0)}
+@media(max-width:600px){
+  .kd-key{min-width:36px;padding:8px 6px}
+  .kd-hand{font-size:16px}
+}
